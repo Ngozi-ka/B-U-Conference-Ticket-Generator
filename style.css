@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: navy;
+  color: aliceblue;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  background-color: #333;
+  padding: 1rem;
+}
+
+.input-container > h2 {
+  color: gold;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 20rem;
+}
+
+.form input,
+select,
+button {
+  padding: 0.5rem;
+  outline: none;
+  background: skyblue;
+  border: none;
+}
+
+.form input::placeholder {
+  color: #000;
+}
+
+.form button {
+    padding: 0.5rem;
+    outline: none;
+    background: rgb(5, 74, 101);
+    border: none;
+  }
+
+.ticket-container {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  background-image: url(Blue\ light.jpeg);
+  gap: 1rem;
+  width: 30rem;
+}
+
+.ticket-container > h1 {
+  color: gold;
+}
+
+.ticket-container > h2 {
+  color: skyblue;
+}
+
+.ticket-container > h4 {
+  color: skyblue;
+}
+
+.instruction {
+  font-size: 12px;
+  color: goldenrod;
+}
+
+.download-btn{
+  display: none;
+}
+
+@media(max-width: 450px){
+  .form {
+  width: 15rem;
+}
+
+.input-container{
+  padding: 0.5rem;
+}
+}

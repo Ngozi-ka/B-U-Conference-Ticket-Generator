@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>TICKET FOR THE B&U CONFERENCE</title>
+  </head>
+  <body>
+   <div class="container">
+      <div class="input-container">
+        <h2>Generate Ticket for the B&U Conference 2025.</h2>
+        <form class="form" action="">
+          <p class="fill">Fill the form below.</p>
+          <input
+            type="text"
+            class="fname"
+            name="name"
+            placeholder="First Name"
+            required
+          />
+
+          <input type="text" class="lname" placeholder="Last Name" required>
+          <input
+            type="email"
+            class="email"
+            name="email"
+            placeholder="Your Email"
+            required
+          />
+          <input
+            type="tel"
+            class="number"
+            name="telephone"
+            placeholder="Your Phone Number"
+            required
+          />
+          <select name="" class="occupation" name="occupation" required>
+            <option disabled hidden selected>Your Ocupation</option>
+            <option value="Student">Student</option>
+            <option value="Self-employed">Self-employed</option>
+            <option value="Employed full-time">Employed full-time</option>
+            <option value="Employed part-time">Employed part-time</option>
+            <option value="Unemployed">Unemployed</option>
+            <option value="Retired">Retired</option>
+          </select>
+          <button type="submit" class="submit-btn">Generate Ticket</button>
+        </form>
+        
+      </div>
+
+      <div class="ticket-container">
+        <h1>THE B&U CONFERENCE 2025</h1>
+        <h2>Welcome <span class="guest"></span> !</h2>
+        <h4>Here is your ticket for the B&U Confernce 2025:</h4>
+        <p class="firstname">Name: Blessing</p>
+        <p class="occup">Occupation: Student</p>
+        <p class="seat-number">Seat Number: 36</p>
+        <p class="ticket-number">Ticket ID: www</p>
+        <p class="instruction">
+          Instruction: Make sure to arrive atleast 30 minutes before the time,
+          check in and have your seat. Any other information will be
+          communicated via your email, thanks for coming.
+        </p>
+        <a href="" class="download-btn">Save Your Ticket</a>
+      </div>
+      
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
